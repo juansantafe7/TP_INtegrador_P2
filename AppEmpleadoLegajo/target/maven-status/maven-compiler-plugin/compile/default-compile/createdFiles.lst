@@ -1,0 +1,10 @@
+dao\GenericDao.class
+entities\Empleado.class
+config\DatabaseConnection.class
+entities\Legajo.class
+entities\Legajo$Estado.class
+service\LegajoService.class
+main\AppMenu.class
+dao\EmpleadoDao.class
+service\EmpleadoService.class
+dao\LegajoDao.class
